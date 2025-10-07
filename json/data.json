@@ -1,0 +1,98 @@
+[
+	{
+		"title": "Pyrite",
+		"image": {
+			"thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyrite_-_Huanzala_mine,_Peru.jpg",
+			"full": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyrite_-_Huanzala_mine,_Peru.jpg"
+		},
+		"credit": "Parent Géry",
+		"license": "CC BY-SA 4.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+		"formula": "FeS₂",
+		"hardness": "6–6.5",
+		"system": "Krychlový",
+		"color": "Zlatá, kovový lesk",
+		"description": "„Kočičí zlato“ — často v krychlích a pyritoedrech.",
+		"source": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Peru.jpg"
+	},
+	{
+		"title": "Malachite",
+		"image": {
+			"thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Malachite-118036.jpg",
+			"full": "https://commons.wikimedia.org/wiki/Special:FilePath/Malachite-118036.jpg"
+		},
+		"credit": "Rob Lavinsky",
+		"license": "CC BY-SA 3.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+		"formula": "Cu₂CO₃(OH)₂",
+		"hardness": "3.5–4",
+		"system": "Monoklinický",
+		"color": "Zelená (páskování)",
+		"description": "Měděný karbonát se soustředným páskováním.",
+		"source": "https://commons.wikimedia.org/wiki/File:Malachite-118036.jpg"
+	},
+	{
+		"title": "Azurite",
+		"image": {
+			"thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Azurite-213351.jpg",
+			"full": "https://commons.wikimedia.org/wiki/Special:FilePath/Azurite-213351.jpg"
+		},
+		"credit": "Rob Lavinsky",
+		"license": "CC BY-SA 3.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+		"formula": "Cu₃(CO₃)₂(OH)₂",
+		"hardness": "3.5–4",
+		"system": "Monoklinický",
+		"color": "Modrá",
+		"description": "Sytě modrý měděný karbonát, často s malachitem.",
+		"source": "https://commons.wikimedia.org/wiki/File:Azurite-213351.jpg"
+	},
+	{
+		"title": "Hematite",
+		"image": {
+			"thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Hematite-254518.jpg",
+			"full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hematite-254518.jpg"
+		},
+		"credit": "Rob Lavinsky",
+		"license": "CC BY-SA 3.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+		"formula": "Fe₂O₃",
+		"hardness": "5.5–6.5",
+		"system": "Trigonální",
+		"color": "Šedá až černá, kovový lesk",
+		"description": "Důležitá železná ruda, často s kovovým leskem.",
+		"source": "https://commons.wikimedia.org/wiki/File:Hematite-254518.jpg"
+	},
+	{
+		"title": "Calcite",
+		"image": {
+			"thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Calcite-202311.jpg",
+			"full": "https://commons.wikimedia.org/wiki/Special:FilePath/Calcite-202311.jpg"
+		},
+		"credit": "Rob Lavinsky",
+		"license": "CC BY-SA 3.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+		"formula": "CaCO₃",
+		"hardness": "3",
+		"system": "Trigonální",
+		"color": "Bílá / bezbarvá",
+		"description": "Známý dvojlom a častý výskyt v přírodě.",
+		"source": "https://commons.wikimedia.org/wiki/File:Calcite-202311.jpg"
+	},
+	{
+		"title": "Fluorite",
+		"image": {
+			"thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Fluorite-270506.jpg",
+			"full": "https://commons.wikimedia.org/wiki/Special:FilePath/Fluorite-270506.jpg"
+		},
+		"credit": "Rob Lavinsky",
+		"license": "CC BY-SA 3.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+		"formula": "CaF₂",
+		"hardness": "4",
+		"system": "Krychlový",
+		"color": "Zelená / fialová (často páskovaná)",
+		"description": "Často fluoreskuje pod UV; typické krychlové krystaly.",
+		"source": "https://commons.wikimedia.org/wiki/File:Fluorite-270506.jpg"
+	}
+]

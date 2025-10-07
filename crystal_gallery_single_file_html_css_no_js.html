@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="cs">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Crystal Gallery — Minerály & Krystaly</title>
+		<meta
+			name="description"
+			content="Galerie minerálů a krystalů s plnoobrazovkovým náhledem a popisem. Čisté HTML + CSS, bez JS."
+		/>
+		<link rel="stylesheet" href="css/styles.css" />
+		<script defer src="scripts/script1.js"></script>
+	</head>
+	<body>
+		<header class="header" role="banner">
+			<div class="disclaimer" role="note" aria-live="polite">
+				<strong>Disclaimer:</strong> Obrázky a popisky pocházejí z veřejných
+				zdrojů (Unsplash, Wikimedia Commons). Některé snímky mohou mít licenční
+				omezení — projekt slouží pouze pro
+				<em>edukační a demonstrační účely</em>.
+				<a href="#license-info">Více informací</a>
+			</div>
+			<div class="header-inner">
+				<div class="brand">Crystal <em>Gallery</em></div>
+				<nav class="nav" aria-label="Hlavní navigace">
+					<a href="#">Minerály</a>
+					<a href="#">Oblíbené</a>
+					<a href="#">O projektu</a>
+				</nav>
+			</div>
+		</header>
+
+		<div class="toolbar" role="region" aria-label="Filtry a vyhledávání">
+			<div class="group">
+				<select class="select" aria-label="Filtr barvy">
+					<option>Všechny barvy</option>
+					<option>Fialová</option>
+					<option>Zelená</option>
+					<option>Zlatá</option>
+					<option>Bezbarvá</option>
+				</select>
+				<select class="select" aria-label="Krystalový systém">
+					<option>Všechny systémy</option>
+					<option>Trigonální</option>
+					<option>Krychlový</option>
+					<option>Monoklinický</option>
+					<option>Triklinický</option>
+				</select>
+			</div>
+			<div class="group">
+				<input
+					class="input"
+					type="search"
+					placeholder="Hledat minerál…"
+					aria-label="Hledat"
+				/>
+				<button class="btn" type="button">Filtrovat</button>
+				<button class="btn" type="button">Reset</button>
+			</div>
+		</div>
+
+		<main>
+			<h2 class="visually-hidden">Galerie minerálů</h2>
+			<section class="gallery" id="gallery">
+				<!-- === CARD 1: Amethyst === -->
+				<article class="card">
+					<a
+						class="card-link"
+						href="#amethyst"
+						aria-label="Otevřít detail: Amethyst"
+					>
+						<img
+							src="https://images.unsplash.com/photo-1582381082715-9be9234e3bfa?w=800"
+							alt="Fialové krystaly ametystu"
+							loading="lazy"
+							decoding="async"
+						/>
+						<div class="meta">
+							<div class="title">Amethyst</div>
+							<span class="badge">Trigonální</span>
+						</div>
+					</a>
+				</article>
+
+				<!-- === CARD 2: Fluorite === -->
+				<article class="card">
+					<a
+						class="card-link"
+						href="#fluorite"
+						aria-label="Otevřít detail: Fluorite"
+					>
+						<img
+							src="https://images.unsplash.com/photo-1582381082777-32b9fa3c857e?w=800"
+							alt="Zelenofialové krystaly fluoritu"
+							loading="lazy"
+							decoding="async"
+						/>
+						<div class="meta">
+							<div class="title">Fluorite</div>
+							<span class="badge">Krychlový</span>
+						</div>
+					</a>
+				</article>
+
+				<!-- === CARD 3: Pyrite === -->
+				<article class="card">
+					<a
+						class="card-link"
+						href="#pyrite"
+						aria-label="Otevřít detail: Pyrite"
+					>
+						<img
+							src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Pyrite_-_Huanzala_mine%2C_Peru.jpg"
+							alt="Zlatě lesklé krychle pyritu"
+							loading="lazy"
+							decoding="async"
+						/>
+						<div class="meta">
+							<div class="title">Pyrite</div>
+							<span class="badge">Krychlový</span>
+						</div>
+					</a>
+				</article>
+
+				<!-- Přidej další karty podle potřeby ... -->
+			</section>
+		</main>
+
+		<!-- ===== Lightbox: Amethyst ===== -->
+		<section
+			class="lightbox"
+			id="amethyst"
+			aria-modal="true"
+			role="dialog"
+			aria-labelledby="amethyst-title"
+		>
+			<a class="lb-close" href="#" aria-label="Zavřít">✕</a>
+			<div class="lb-dialog">
+				<div class="lb-media">
+					<img
+						src="https://images.unsplash.com/photo-1582381082715-9be9234e3bfa?w=1600"
+						alt="Detail ametystu"
+					/>
+				</div>
+				<div class="lb-body">
+					<div class="lb-title" id="amethyst-title">Amethyst</div>
+					<dl class="lb-props">
+						<dt>Vzorec</dt>
+						<dd>SiO₂</dd>
+						<dt>Tvrdost</dt>
+						<dd>7 (Mohs)</dd>
+						<dt>Systém</dt>
+						<dd>Trigonální</dd>
+						<dt>Barva</dt>
+						<dd>Fialová</dd>
+					</dl>
+					<p class="lb-desc">
+						Fialová odrůda křemene. Často tvoří geody a šestihranné krystaly.
+						Zbarvení způsobují stopy železa a působení ionizujícího záření.
+					</p>
+					<p class="lb-credit">
+						Kredit: Amjith S / Unsplash — Licence: Unsplash License (Free to
+						use)
+					</p>
+					<div class="lb-actions">
+						<a
+							class="btn-link"
+							href="https://unsplash.com/photos/amethyst-crystals-on-black-surface-b4A4b83XPiI"
+							target="_blank"
+							rel="noopener"
+							>Zdroj / detail</a
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== Lightbox: Fluorite ===== -->
+		<section
+			class="lightbox"
+			id="fluorite"
+			aria-modal="true"
+			role="dialog"
+			aria-labelledby="fluorite-title"
+		>
+			<a class="lb-close" href="#" aria-label="Zavřít">✕</a>
+			<div class="lb-dialog">
+				<div class="lb-media">
+					<img
+						src="https://images.unsplash.com/photo-1582381082777-32b9fa3c857e?w=1600"
+						alt="Detail fluoritu"
+					/>
+				</div>
+				<div class="lb-body">
+					<div class="lb-title" id="fluorite-title">Fluorite</div>
+					<dl class="lb-props">
+						<dt>Vzorec</dt>
+						<dd>CaF₂</dd>
+						<dt>Tvrdost</dt>
+						<dd>4 (Mohs)</dd>
+						<dt>Systém</dt>
+						<dd>Krychlový</dd>
+						<dt>Barva</dt>
+						<dd>Zelená / fialová</dd>
+					</dl>
+					<p class="lb-desc">
+						Fluorit často vytváří dokonalé krychlové krystaly a může
+						fluoreskovat pod UV světlem. Obvyklé jsou pestré barevné pásky.
+					</p>
+					<p class="lb-credit">
+						Kredit: Amjith S / Unsplash — Licence: Unsplash License (Free to
+						use)
+					</p>
+					<div class="lb-actions">
+						<a
+							class="btn-link"
+							href="https://unsplash.com/s/photos/fluorite"
+							target="_blank"
+							rel="noopener"
+							>Zdroj / detail</a
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== Lightbox: Pyrite ===== -->
+		<section
+			class="lightbox"
+			id="pyrite"
+			aria-modal="true"
+			role="dialog"
+			aria-labelledby="pyrite-title"
+		>
+			<a class="lb-close" href="#" aria-label="Zavřít">✕</a>
+			<div class="lb-dialog">
+				<div class="lb-media">
+					<img
+						src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Pyrite_-_Huanzala_mine%2C_Peru.jpg"
+						alt="Detail pyritu"
+					/>
+				</div>
+				<div class="lb-body">
+					<div class="lb-title" id="pyrite-title">Pyrite</div>
+					<dl class="lb-props">
+						<dt>Vzorec</dt>
+						<dd>FeS₂</dd>
+						<dt>Tvrdost</dt>
+						<dd>6–6,5 (Mohs)</dd>
+						<dt>Systém</dt>
+						<dd>Krychlový</dd>
+						<dt>Barva</dt>
+						<dd>Zlatá, kovový lesk</dd>
+					</dl>
+					<p class="lb-desc">
+						"Kočičí zlato" se vyskytuje v krychlových a pyritoedrických tvarech.
+						Často se zaměňuje se zlatem kvůli barvě a lesku.
+					</p>
+					<p class="lb-credit">
+						Kredit: Parent Géry / Wikimedia Commons — Licence: CC BY-SA 4.0
+					</p>
+					<div class="lb-actions">
+						<a
+							class="btn-link"
+							href="https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Peru.jpg"
+							target="_blank"
+							rel="noopener"
+							>Zdroj / detail</a
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			© 2025 Crystal Gallery — Edukační projekt
+			<section
+				id="license-info"
+				style="
+					max-width: 800px;
+					margin: 40px auto;
+					padding: 20px;
+					color: #a5adbd;
+				"
+			>
+				<h3>Informace o licencích</h3>
+				<p>
+					Všechny fotografie v této galerii pocházejí z veřejných zdrojů
+					(Unsplash, Wikimedia Commons) a jsou použity v souladu s licenčními
+					podmínkami autorů.
+				</p>
+			</section>
+		</footer>
+	</body>
+</html>
